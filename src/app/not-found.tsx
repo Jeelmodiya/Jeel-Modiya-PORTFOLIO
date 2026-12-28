@@ -1,17 +1,16 @@
-import NyanCat from "@/components/nyan-cat";
-import { cn } from "@/lib/utils";
-import Spline from "@splinetool/react-spline";
-import { Application } from "@splinetool/runtime";
-import React, { Suspense } from "react";
+import Link from "next/link";
 
-const NotFoundPage = () => {
+export default function NotFound() {
   return (
-    <>
-      <Suspense fallback={<div>Loading...</div>}>
-        <Spline scene="/assets/404.spline" style={{ height: "100vh" }} />
-      </Suspense>
-    </>
+    <main className="hero">
+      <div className="wrap">
+        <p className="eyebrow">Page not found</p>
+        <h1>Jeel Modiya</h1>
+        <p className="lede">That page does not exist. My work is on the home page.</p>
+        <div className="cta">
+          <Link className="btn primary" href="/">View my work</Link>
+        </div>
+      </div>
+    </main>
   );
-};
-
-export default NotFoundPage;
+}

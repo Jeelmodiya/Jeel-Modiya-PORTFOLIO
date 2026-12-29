@@ -87,13 +87,15 @@ const WORK: Work[] = [
   {
     category: "Web Projects",
     title: "Track — task management system",
-    text: "A platform for teams to assign tasks, track progress and share updates, built as a clean and simple web app.",
+    text: "A working task board to add tasks, move them from To Do to Done, search projects and follow progress. Try it live, no sign-up needed.",
     tools: ["Next.js", "TypeScript", "Tailwind CSS"],
     visual: "v4",
     label: "Track",
     mock: "WEB APP",
+    image: "/track-preview.png",
+    imageAlt: "Track project preview showing a task board with To Do, In Progress and Done columns",
     links: [
-      { label: "Live app", href: "https://track-amber.vercel.app/sign-in" },
+      { label: "Live app", href: "https://track-jeel.vercel.app" },
       { label: "GitHub", href: "https://github.com/Jeelmodiya/Track" },
     ],
   },

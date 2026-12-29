@@ -235,6 +235,7 @@ export default function Home() {
             <a href="#work">Work</a>
             <a href="#carousels">Carousels</a>
             <a href="#reels">Reels</a>
+            <a href="#data">Data</a>
             <a href="#experience">Experience</a>
             <a href="#skills">Skills</a>
             <a href="#contact">Contact</a>
@@ -426,6 +427,44 @@ export default function Home() {
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="block" id="data">
+          <div className="wrap">
+            <h2>Data Project</h2>
+            <p className="sub">
+              I also check the numbers behind the content. In my Dubai Social Media Analytics
+              project I used SQL and Python on sample campaign data to compare carousels, reels
+              and static posts. Carousels had the best engagement rate, and reels brought the
+              most leads per post.
+            </p>
+            <div className="charts">
+              <figure className="chart">
+                <img
+                  src="/charts/engagement-rate-by-content-type.png"
+                  alt="Chart showing engagement rate by content type: Carousel 11.71 percent, Reel 10.32 percent, Static post 10.56 percent"
+                  loading="lazy"
+                />
+                <figcaption>Engagement rate by content type</figcaption>
+              </figure>
+              <figure className="chart">
+                <img
+                  src="/charts/leads-per-post-by-content-type.png"
+                  alt="Chart showing leads per post by content type: Carousel 22.2, Reel 27.2, Static post 11.3"
+                  loading="lazy"
+                />
+                <figcaption>Leads per post by content type</figcaption>
+              </figure>
+            </div>
+            <p className="fineprint">
+              Sample data created for learning, not real client data. See the full project,
+              SQL queries and Python code on{" "}
+              <a href="https://github.com/Jeelmodiya/dubai-social-media-analytics" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              .
+            </p>
           </div>
         </section>
 

@@ -120,6 +120,14 @@ h2{margin:0 0 10px;font-size:clamp(32px,5vw,48px);text-transform:uppercase;lette
 .links a{color:var(--acc);text-decoration:none}
 .links a:hover{text-decoration:underline}
 .fineprint{color:#7f8ea0;font-size:13px;margin-top:20px;max-width:760px}
+.carousel{margin:0 0 38px}
+.carousel h3{margin:0 0 6px;font-size:22px}
+.carousel p{margin:0 0 16px;color:var(--muted);max-width:760px}
+.carousel-row{display:flex;gap:16px;overflow-x:auto;padding:4px 4px 16px;scroll-snap-type:x mandatory;
+  scrollbar-width:thin;scrollbar-color:var(--acc) transparent}
+.carousel-row img{flex:0 0 auto;width:min(300px,78vw);height:auto;aspect-ratio:4/5;object-fit:cover;
+  border:1px solid var(--line);scroll-snap-align:start;background:#05070d;
+  clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px)}
 .reels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .reel{border:1px solid var(--line);overflow:hidden;background:#05070d;
   clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}

@@ -141,6 +141,24 @@ const REELS = [
   },
 ];
 
+const CAROUSELS = [
+  {
+    title: "Dubai Real Estate Launch",
+    text: "Premium teal and gold launch carousel: hook, amenities, payment plan, location and call to action. Concept design, 5 slides.",
+    slides: [1, 2, 3, 4, 5].map((n) => `/carousels/real-estate-0${n}.png`),
+  },
+  {
+    title: "Jeel Modiya — Designer Intro",
+    text: "Bold violet and pink personal-brand carousel: what I do, my process, my tools and hire-me call to action. Concept design, 5 slides.",
+    slides: [1, 2, 3, 4, 5].map((n) => `/carousels/designer-0${n}.png`),
+  },
+  {
+    title: "Festival Event",
+    text: "Warm gold community-event carousel: invitation, highlights, family welcome, event pass and save-and-share. Concept design, 5 slides.",
+    slides: [1, 2, 3, 4, 5].map((n) => `/carousels/festival-0${n}.png`),
+  },
+];
+
 const SERVICES = [
   {
     title: "Social media design",
@@ -215,6 +233,7 @@ export default function Home() {
           </a>
           <nav className="main" aria-label="Main">
             <a href="#work">Work</a>
+            <a href="#carousels">Carousels</a>
             <a href="#reels">Reels</a>
             <a href="#experience">Experience</a>
             <a href="#skills">Skills</a>
@@ -348,6 +367,40 @@ export default function Home() {
               Cover visuals are original concept artwork created for this portfolio. Company
               names describe the role and type of work from my CV; real client files can replace
               these covers when available.
+            </p>
+          </div>
+        </section>
+
+        <section className="block" id="carousels">
+          <div className="wrap">
+            <h2>Carousel_Lab</h2>
+            <p className="sub">
+              Custom Instagram carousels I designed for this portfolio — swipe each row sideways
+              to see all 5 slides. Real estate, personal brand and festival event styles.
+            </p>
+            {CAROUSELS.map((c) => (
+              <article className="carousel" key={c.title}>
+                <h3>{c.title}</h3>
+                <p>{c.text}</p>
+                <div className="carousel-row" aria-label={`${c.title} slides`}>
+                  {c.slides.map((src, i) => (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      key={src}
+                      src={src}
+                      alt={`${c.title} concept carousel slide ${i + 1} of 5`}
+                      loading="lazy"
+                      width={1080}
+                      height={1350}
+                    />
+                  ))}
+                </div>
+              </article>
+            ))}
+            <p className="fineprint">
+              These carousels are original concept designs created for this portfolio, labelled
+              as concept work on every slide. Real client carousels can replace them when files
+              are available.
             </p>
           </div>
         </section>

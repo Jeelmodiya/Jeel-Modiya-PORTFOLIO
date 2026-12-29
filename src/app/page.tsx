@@ -38,6 +38,8 @@ const WORK: Work[] = [
     visual: "v1",
     label: "Akshar Launch Campaign",
     mock: "CAROUSEL · 01/06",
+    image: "/akshar-logo.png",
+    imageAlt: "Akshar Real Estate logo",
   },
   {
     category: "Reels & Video",

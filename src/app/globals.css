@@ -27,8 +27,8 @@ a{color:inherit}
 header.sitebar{position:sticky;top:0;z-index:30;background:rgba(2,6,12,.72);
   backdrop-filter:blur(12px);border-bottom:1px solid color-mix(in srgb,var(--acc) 40%,transparent)}
 header.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px}
-.logo{font-family:ui-monospace,Menlo,monospace;font-weight:900;letter-spacing:.2em;font-size:14px;text-decoration:none}
-.logo span{color:var(--acc);text-shadow:0 0 16px var(--acc)}
+.logo{font-weight:800;letter-spacing:.01em;font-size:19px;text-decoration:none;color:#fff;white-space:nowrap}
+.logo span{color:var(--gold)}
 nav.main{display:flex;gap:20px;font-size:14px;font-weight:700}
 nav.main a{text-decoration:none;color:#c8d6e4}
 nav.main a:hover{color:var(--acc)}
@@ -37,15 +37,14 @@ nav.main a:hover{color:var(--acc)}
   background:rgba(255,255,255,.07);border-radius:999px;padding:6px 11px;font-size:11px;font-weight:900}
 .themes button.on{background:var(--acc);color:#02110e;border-color:var(--acc)}
 .hero{padding:64px 0 10px;position:relative;overflow:hidden}
-.sys{font-family:ui-monospace,Menlo,monospace;color:var(--acc);font-size:12px;
-  letter-spacing:.18em;text-transform:uppercase;margin:0 0 18px}
-h1{font-size:clamp(58px,13vw,118px);line-height:.88;margin:0 0 20px;letter-spacing:-.05em;
-  text-transform:uppercase;position:relative;z-index:1;
-  text-shadow:3px 0 rgba(255,92,138,.55),-3px 0 color-mix(in srgb,var(--acc) 70%,transparent),
-  0 0 42px color-mix(in srgb,var(--acc) 40%,transparent)}
-h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--acc)}
-h1 .gold{background:linear-gradient(90deg,var(--gold),#ff7a59,var(--pink),var(--acc2));
+.sys{color:var(--acc);font-size:13px;font-weight:800;
+  letter-spacing:.16em;text-transform:uppercase;margin:0 0 18px}
+h1{font-size:clamp(54px,10.5vw,104px);line-height:1.02;margin:0 0 18px;letter-spacing:-.025em;
+  font-weight:800;color:#fff;position:relative;z-index:1}
+h1 .gold{background:linear-gradient(92deg,#ffffff 0%,var(--gold) 55%,var(--acc) 115%);
   -webkit-background-clip:text;background-clip:text;color:transparent}
+.name-rule{width:118px;height:5px;border-radius:999px;margin:0 0 26px;
+  background:linear-gradient(90deg,var(--gold),var(--acc))}
 .role{font-weight:900;font-size:clamp(17px,2.6vw,22px);line-height:1.5;margin:0 0 12px;max-width:760px}
 .lede{color:var(--muted);font-size:17px;max-width:700px;margin:0 0 24px}
 .cta{display:flex;flex-wrap:wrap;gap:10px}

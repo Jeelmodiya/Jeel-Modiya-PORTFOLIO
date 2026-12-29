@@ -229,7 +229,7 @@ export default function Home() {
       <header className="sitebar">
         <div className="wrap">
           <a className="logo" href="#top">
-            JEEL<span>_</span>MODIYA
+            Jeel Modiya<span>.</span>
           </a>
           <nav className="main" aria-label="Main">
             <a href="#work">Work</a>
@@ -270,13 +270,11 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <p className="sys">{"// Dubai, UAE · Available immediately"}</p>
+            <p className="sys">Dubai, UAE · Available immediately</p>
             <h1>
-              Jeel
-              <br />
-              <em>Modi</em>
-              <span className="gold">ya</span>
+              Jeel <span className="gold">Modiya</span>
             </h1>
+            <div className="name-rule" aria-hidden="true" />
             <p className="role">
               Graphic Designer | Social Media Content Creator | Video Editor | WordPress Web Designer
             </p>

@@ -19,7 +19,7 @@ const config = {
   email: "jeelmodiya@gmail.com",
   site: "https://jeel-modiya-portfolio-apz4.vercel.app",
   get ogImg() {
-    return this.site + "/assets/seo/og-image.png";
+    return this.site + "/og-jeel-modiya.png";
   },
   social: {
     linkedin: "https://www.linkedin.com/in/jeel-modiya-a5070b304/",

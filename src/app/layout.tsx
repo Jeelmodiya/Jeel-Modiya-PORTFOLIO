@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: config.title,
     description: config.description.short,
     url: config.site,
-    images: [{ url: config.ogImg, width: 800, height: 600, alt: "Jeel Modiya portfolio" }],
+    images: [{ url: config.ogImg, width: 1200, height: 630, alt: "Jeel Modiya — Graphic Designer in Dubai" }],
     type: "website",
   },
   twitter: {

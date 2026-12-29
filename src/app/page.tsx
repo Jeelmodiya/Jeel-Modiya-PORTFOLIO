@@ -92,6 +92,10 @@ const WORK: Work[] = [
     visual: "v5",
     label: "Landing Pages & SEO",
     mock: "SEO · ON-PAGE",
+    image: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fchantillycab.com%2F?w=1200",
+    imageAlt: "Chantilly Cab website homepage preview",
+    imageCover: true,
+    links: [{ label: "Visit Chantilly Cab", href: "https://chantillycab.com/" }],
   },
   {
     category: "Web Projects",

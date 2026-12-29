@@ -78,6 +78,8 @@ const WORK: Work[] = [
     visual: "v4",
     label: "Elementor Websites",
     mock: "WORDPRESS · LIVE",
+    image: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fdullestaxi.com%2F?w=1200",
+    imageAlt: "Dulles Taxi website homepage preview",
     links: [{ label: "Visit Dulles Taxi", href: "https://dullestaxi.com/" }],
   },
   {

@@ -110,6 +110,7 @@ h2{margin:0 0 10px;font-size:clamp(32px,5vw,48px);text-transform:uppercase;lette
 .v5{background:linear-gradient(135deg,#101827,#0f766e)}
 .v6{background:linear-gradient(135deg,#2a0a2e,#7c3aed)}
 .card img.shot{width:100%;height:260px;object-fit:contain;object-position:center;background:#0b1824;display:block}
+.card img.shot-cover{object-fit:cover;object-position:top center}
 .card .body{padding:22px;display:flex;flex-direction:column;gap:10px}
 .card h3{margin:0;font-size:21px}
 .card p{margin:0;color:var(--muted)}

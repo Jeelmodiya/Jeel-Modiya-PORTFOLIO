@@ -24,6 +24,7 @@ type Work = {
   mock: string;
   image?: string;
   imageAlt?: string;
+  imageCover?: boolean;
   links?: { label: string; href: string }[];
 };
 
@@ -80,6 +81,7 @@ const WORK: Work[] = [
     mock: "WORDPRESS · LIVE",
     image: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fdullestaxi.com%2F?w=1200",
     imageAlt: "Dulles Taxi website homepage preview",
+    imageCover: true,
     links: [{ label: "Visit Dulles Taxi", href: "https://dullestaxi.com/" }],
   },
   {
@@ -342,7 +344,7 @@ export default function Home() {
                 <article className="card" key={w.title}>
                   {w.image ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img className="shot" src={w.image} alt={w.imageAlt || w.title} loading="lazy" />
+                    <img className={w.imageCover ? "shot shot-cover" : "shot"} src={w.image} alt={w.imageAlt || w.title} loading="lazy" />
                   ) : (
                     <div className={`visual ${w.visual}`}>
                       <span className="mock">{w.mock}</span>

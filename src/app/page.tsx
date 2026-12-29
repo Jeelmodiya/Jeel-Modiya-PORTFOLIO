@@ -58,6 +58,8 @@ const WORK: Work[] = [
     visual: "v3",
     label: "Gujarati Samaj UAE",
     mock: "POSTER SERIES",
+    image: "/gujarati-samaj-logo-white.png",
+    imageAlt: "Gujarati Samaj UAE logo",
   },
   {
     category: "Social Media Design",

@@ -50,6 +50,10 @@ const WORK: Work[] = [
     visual: "v2",
     label: "Reels & AI Video",
     mock: "9:16 · REEL",
+    image: "/reels-preview-dubai.png",
+    imageAlt: "Dubai reels preview: Burj Khalifa, Dubai Marina and Downtown in Instagram Reels layout",
+    imageCover: true,
+    links: [{ label: "See reel previews", href: "#reels" }],
   },
   {
     category: "Social Media Design",

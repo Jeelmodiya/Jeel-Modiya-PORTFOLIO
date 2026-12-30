@@ -140,6 +140,13 @@ const WORK: Work[] = [
     visual: "v3",
     label: "My Medical Shop",
     mock: "BILLING APP",
+    image: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fjeelmodiya.github.io%2Fmy-medical-shop%2F?w=1200",
+    imageAlt: "My Medical Shop pharmacy billing app homepage preview",
+    imageCover: true,
+    links: [
+      { label: "Live app", href: "https://jeelmodiya.github.io/my-medical-shop/" },
+      { label: "GitHub", href: "https://github.com/Jeelmodiya/my-medical-shop" },
+    ],
   },
 ];
 

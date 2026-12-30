@@ -316,8 +316,8 @@ export default function Home() {
             </p>
             <div className="cta">
               <a className="btn primary" href="#work">Enter portfolio →</a>
-              <a className="btn gold" href="/Jeel-Modiya-CV.pdf" download>
-                Download my CV
+              <a className="btn gold" href="/Jeel-Modiya-CV.pdf" target="_blank" rel="noreferrer">
+                Show my CV
               </a>
               <a className="btn glass" href={WHATSAPP} target="_blank" rel="noreferrer">WhatsApp</a>
               <a className="btn glass" href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a>
@@ -598,7 +598,7 @@ export default function Home() {
                 WordPress website? I&apos;m in Dubai and available immediately.
               </p>
               <div className="cta">
-                <a className="btn gold" href="/Jeel-Modiya-CV.pdf" download>Download my CV</a>
+                <a className="btn gold" href="/Jeel-Modiya-CV.pdf" target="_blank" rel="noreferrer">Show my CV</a>
                 <a className="btn glass" href={WHATSAPP} target="_blank" rel="noreferrer">WhatsApp me</a>
                 <a className="btn glass" href={`mailto:${EMAIL}`}>{EMAIL}</a>
                 <a className="btn glass" href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a>

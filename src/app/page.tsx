@@ -6,6 +6,7 @@ import type { CSSProperties } from "react";
 const LINKEDIN = "https://www.linkedin.com/in/jeel-modiya-a5070b304/";
 const GITHUB = "https://github.com/Jeelmodiya/";
 const EMAIL = "jeelmodiya@gmail.com";
+const WHATSAPP = "https://wa.me/971501134522?text=Hi%20Jeel%2C%20I%20saw%20your%20portfolio";
 
 const THEMES = {
   cyan: { acc: "#2dd4bf", acc2: "#a78bfa" },
@@ -315,9 +316,10 @@ export default function Home() {
             </p>
             <div className="cta">
               <a className="btn primary" href="#work">Enter portfolio →</a>
-              <a className="btn gold" href={`mailto:${EMAIL}?subject=CV%20request%20-%20Jeel%20Modiya`}>
-                Ask for my CV
+              <a className="btn gold" href="/Jeel-Modiya-CV.pdf" download>
+                Download my CV
               </a>
+              <a className="btn glass" href={WHATSAPP} target="_blank" rel="noreferrer">WhatsApp</a>
               <a className="btn glass" href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a>
               <a className="btn glass" href={GITHUB} target="_blank" rel="noreferrer">GitHub</a>
             </div>
@@ -341,7 +343,7 @@ export default function Home() {
 
         <section className="block" id="work">
           <div className="wrap">
-            <h2>Selected_Work</h2>
+            <h2>Selected Work</h2>
             <p className="sub">
               Design and social media first, then WordPress, then web projects — the same order
               as my CV.
@@ -402,7 +404,7 @@ export default function Home() {
 
         <section className="block" id="carousels">
           <div className="wrap">
-            <h2>Carousel_Lab</h2>
+            <h2>Carousels</h2>
             <p className="sub">
               Custom Instagram carousels I designed for this portfolio — swipe each row sideways
               to see all 5 slides. Real estate, personal brand and festival event styles.
@@ -436,7 +438,7 @@ export default function Home() {
 
         <section className="block" id="reels">
           <div className="wrap">
-            <h2>Reels_Lab</h2>
+            <h2>Reels</h2>
             <p className="sub">
               Vertical reel formats I create: property launches, AI video and event highlights.
               These are animated concept previews of the style and flow.
@@ -590,16 +592,33 @@ export default function Home() {
         <section className="block" id="contact">
           <div className="wrap">
             <div className="contact">
-              <h2>Start Transmission</h2>
+              <h2>Contact</h2>
               <p>
                 Looking for a graphic designer who can also handle social media, reels and your
                 WordPress website? I&apos;m in Dubai and available immediately.
               </p>
               <div className="cta">
-                <a className="btn gold" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+                <a className="btn gold" href="/Jeel-Modiya-CV.pdf" download>Download my CV</a>
+                <a className="btn glass" href={WHATSAPP} target="_blank" rel="noreferrer">WhatsApp me</a>
+                <a className="btn glass" href={`mailto:${EMAIL}`}>{EMAIL}</a>
                 <a className="btn glass" href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a>
                 <a className="btn glass" href={GITHUB} target="_blank" rel="noreferrer">GitHub</a>
               </div>
+              <form
+                className="contact-form"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  const f = new FormData(e.currentTarget);
+                  const subject = encodeURIComponent("Portfolio enquiry from " + String(f.get("name") || ""));
+                  const body = encodeURIComponent(String(f.get("message") || "") + "\n\nFrom: " + String(f.get("name") || "") + " (" + String(f.get("email") || "") + ")");
+                  window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
+                }}
+              >
+                <input name="name" required placeholder="Your name" aria-label="Your name" />
+                <input name="email" type="email" required placeholder="Your email" aria-label="Your email" />
+                <textarea name="message" required rows={4} placeholder="Tell me about the role or project" aria-label="Your message" />
+                <button className="btn primary" type="submit">Send message</button>
+              </form>
             </div>
           </div>
         </section>

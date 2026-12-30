@@ -70,6 +70,10 @@ const WORK: Work[] = [
     visual: "v6",
     label: "Instagram Carousels",
     mock: "SWIPE →",
+    image: "/carousel-preview.png",
+    imageAlt: "Three Instagram carousel cover designs by Jeel Modiya",
+    imageCover: true,
+    links: [{ label: "See all carousels", href: "#carousels" }],
   },
   {
     category: "WordPress",
